@@ -480,6 +480,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--plum);outline-offse
 .works img{height:240px;max-width:80vw;object-fit:cover;border-radius:22px;display:block;background:var(--paper)}
 .wrap{max-width:560px;margin:0 auto;padding:0 18px;display:flex;flex-direction:column;gap:22px}
 .who{display:flex;gap:14px;align-items:center;margin-top:20px}
+.about{margin:16px 0 0;font-size:16px;line-height:1.6;max-width:65ch;text-wrap:pretty}
 .ava{width:62px;height:62px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;font:600 26px var(--serif);color:#fff;object-fit:cover;border:3px solid var(--paper)}
 h1{margin:0;font:600 clamp(26px,7.5vw,32px)/1.1 var(--serif);letter-spacing:-.3px;text-wrap:balance}
 .lead{margin:3px 0 0;color:var(--muted);font-size:15px}
@@ -532,6 +533,7 @@ ${photos.length ? `${lessons ? '<h2 class="works-h">Как проходят за
     ${rating.length ? `<p class="lead"><span class="stars">★ ${avg.toFixed(1)}</span>, ${reviews.length} отз.</p>` : ""}
     ${m.seeksJob ? '<span class="job">Ищет постоянную работу</span>' : ""}
   </div></div>
+  ${m.about ? `<p class="about">${esc(m.about)}</p>` : ""}
 
   ${rows ? `<section class="card"><h2>Цены</h2>${rows}<p class="note">Цены указаны мастером.</p></section>` : ""}
 
