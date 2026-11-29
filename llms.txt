@@ -29,10 +29,10 @@
 - [Занятия и мастер-классы в Нови-Саде](https://nasta11.github.io/mastera/novi-sad/zanyatiya-i-master-klassy/): 1 мастер, цены от 1 200 дин
 - [Фитнес, аппаратные процедуры по телу, Сремска Митровица](https://nasta11.github.io/mastera/sremska-mitrovitsa/fitnes-apparatnye-protsedury-po-telu/): 1 мастер, цены от 700 дин
 - [Домашняя еда и полуфабрикаты в Суботице](https://nasta11.github.io/mastera/subotitsa/domashnyaya-eda-i-polufabrikaty/): 1 мастер, цены от 100 дин
-- [IT, сайты и дизайн в Суботице](https://nasta11.github.io/mastera/subotitsa/it-sayty-i-dizayn/): 1 мастер, цены от 10 €
+- [IT, сайты и дизайн в Суботице](https://nasta11.github.io/mastera/subotitsa/it-sayty-i-dizayn/): 2 мастера, цены от 1 000 дин
 - [Маникюр и педикюр в Суботице](https://nasta11.github.io/mastera/subotitsa/manikyur-i-pedikyur/): 1 мастер, цены от 1 500 дин
 - [Репетиторы и языки в Суботице](https://nasta11.github.io/mastera/subotitsa/repetitory-i-yazyki/): 1 мастер, цены от 1 000 дин
 - [Спорт и фитнес в Суботице](https://nasta11.github.io/mastera/subotitsa/sport-i-fitnes/): 1 мастер, цены от 2 000 дин
 - [Тату и пирсинг в Суботице](https://nasta11.github.io/mastera/subotitsa/tatu-i-pirsing/): 1 мастер, цены от 2 000 дин
-- [Занятия и мастер-классы в Суботице](https://nasta11.github.io/mastera/subotitsa/zanyatiya-i-master-klassy/): 2 мастера, цены от 1 000 дин
+- [Занятия и мастер-классы в Суботице](https://nasta11.github.io/mastera/subotitsa/zanyatiya-i-master-klassy/): 1 мастер, цены от 1 200 дин
 - [Животные и груминг в Суботице](https://nasta11.github.io/mastera/subotitsa/zhivotnye-i-gruming/): 1 мастер, цены от 800 дин
