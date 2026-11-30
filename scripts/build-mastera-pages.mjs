@@ -81,6 +81,31 @@ function cardHtml(m, i) {
 </article>`;
 }
 
+// People search for the dish or the procedure ("пельмени Суботица"), not for the
+// catalog's category, so page titles lead with the first few price lines:
+// "Пельмени, вареники, блины в Суботице". Long or code-like names ("2D") are skipped;
+// with nothing usable the title stays as it was.
+// Tutors, nannies, psychologists and photographers are searched by who they are
+// ("репетитор английского"), so their titles keep the category.
+function keyServices(cards, max = 42) {
+  const byWho = [...LESSONS, "Няня", "Фотограф"];
+  if (cards.some((m) => byWho.includes(m.service))) return "";
+  const seen = new Set();
+  const out = [];
+  for (const m of cards) for (const p of m.prices || []) {
+    const name = String(p.name || "").replace(/\s*\(.*?\)\s*/g, " ").split(/:\s|,\s/)[0].trim();
+    const key = name.toLowerCase();
+    if (name.length < 4 || name.length > 28 || /^\d/.test(name) || seen.has(key)) continue;
+    // Only the first letter changes case, and only a Cyrillic one: "ШВЗ", "Russian Volume" stay.
+    const shown = out.length ? name.replace(/^[А-ЯЁ](?=[а-яё])/, (c) => c.toLowerCase()) : name.charAt(0).toUpperCase() + name.slice(1);
+    if ([...out, shown].join(", ").length > max) continue;
+    seen.add(key);
+    out.push(shown);
+    if (out.length === 3) return out.join(", ");
+  }
+  return out.join(", ");
+}
+
 function pageHtml({ city, service, cards, path, others }) {
   const h1 = title(service, city);
   const from = cheapest(cards);
@@ -95,6 +120,9 @@ function pageHtml({ city, service, cards, path, others }) {
     .map((name, i) => (i === 0 ? name : name.charAt(0).toLowerCase() + name.slice(1)))
     .join(", ");
   const description = `${h1}: ${cards.length} ${plural(cards.length)}${from ? `, цены ${from}` : ""}.${what ? ` ${what}.` : ""} ${names}. Где принимают, точные цены и как записаться.`.slice(0, 300);
+  const key = keyServices(cards);
+  const where = CITY_IN[city] ? `в ${CITY_IN[city]}` : `· ${city}`;
+  const seoTitle = key ? `${key} ${where}: мастера и цены` : `${h1}: мастера и цены`;
   const url = `${SITE}${path}`;
   const catalog = `/mastera/?city=${encodeURIComponent(city)}&svc=${encodeURIComponent(service)}`;
   return `<!doctype html>
@@ -103,11 +131,11 @@ function pageHtml({ city, service, cards, path, others }) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- ${MARK}: do not edit by hand, the page is rebuilt from the catalog data -->
-<title>${esc(h1)}: мастера и цены · Свои мастера</title>
+<title>${esc(seoTitle)} · Свои мастера</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${url}">
 <meta property="og:site_name" content="Botika">
-<meta property="og:title" content="${esc(h1)}: мастера и цены">
+<meta property="og:title" content="${esc(seoTitle)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="${url}">
@@ -381,6 +409,10 @@ function masterPageHtml(m, i, { categoryPath, neighbours, og }) {
   const url = `${SITE}${m.path}`;
   const cityIn = CITY_IN[m.city] ? `в ${CITY_IN[m.city]}` : m.city;
   const h1 = m.name;
+  const key = keyServices([m], 40);
+  const seoTitle = key
+    ? `${m.name}: ${key.replace(/^[А-ЯЁ](?=[а-яё])/, (c) => c.toLowerCase())} ${CITY_IN[m.city] ? cityIn : `· ${m.city}`}`
+    : `${m.name} — ${m.service} ${cityIn}`;
   const prices = (m.prices || []).filter((p) => p && p.name);
   const from = cheapest([m]);
   const what = prices.slice(0, 4).map((p) => p.name).join(", ");
@@ -444,11 +476,11 @@ function masterPageHtml(m, i, { categoryPath, neighbours, og }) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- ${MARK}: do not edit by hand, the page is rebuilt from the catalog data -->
-<title>${esc(m.name)} — ${esc(m.service)} ${esc(cityIn)} · Свои мастера</title>
+<title>${esc(seoTitle)} · Свои мастера</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${url}">
 <meta property="og:site_name" content="Botika">
-<meta property="og:title" content="${esc(m.name)} — ${esc(m.service)} ${esc(cityIn)}">
+<meta property="og:title" content="${esc(seoTitle)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="${url}">
