@@ -1,6 +1,6 @@
 # Свои мастера (Botika)
 
-> Бесплатный каталог мастеров и специалистов в Сербии: Суботица, Белград, Нови-Сад, Бечей, Сремска Митровица. У каждого мастера — точные цены на каждую услугу, где он принимает, фото работ и запись в один клик (Telegram, WhatsApp, Viber). Без комиссий. Сейчас 23 мастера.
+> Бесплатный каталог мастеров и специалистов в Сербии: Суботица, Белград, Нови-Сад, Бечей, Сремска Митровица. У каждого мастера — точные цены на каждую услугу, где он принимает, фото работ и запись в один клик (Telegram, WhatsApp, Viber). Без комиссий. Сейчас 24 мастера.
 
 Мастера добавляются бесплатно через Telegram-бота https://t.me/svoi_mastera_bot. Каталог обновляется автоматически.
 
@@ -11,7 +11,7 @@
 ## Города
 - [Мастера в Суботице](https://nasta11.github.io/mastera/subotitsa/): 9 мастеров
 - [Мастера в Белграде](https://nasta11.github.io/mastera/belgrad/): 7 мастеров
-- [Мастера в Нови-Саде](https://nasta11.github.io/mastera/novi-sad/): 5 мастеров
+- [Мастера в Нови-Саде](https://nasta11.github.io/mastera/novi-sad/): 6 мастеров
 - [Мастера — Бечей](https://nasta11.github.io/mastera/bechey/): 1 мастер
 - [Мастера — Сремска Митровица](https://nasta11.github.io/mastera/sremska-mitrovitsa/): 1 мастер
 
@@ -26,7 +26,7 @@
 - [Брови и ресницы в Нови-Саде](https://nasta11.github.io/mastera/novi-sad/brovi-i-resnitsy/): 1 мастер, цены от 1 000 дин
 - [Косметолог в Нови-Саде](https://nasta11.github.io/mastera/novi-sad/kosmetolog/): 1 мастер, цены от 8 000 дин
 - [Массаж в Нови-Саде](https://nasta11.github.io/mastera/novi-sad/massazh/): 1 мастер, цены от 3 200 дин
-- [Волосы в Нови-Саде](https://nasta11.github.io/mastera/novi-sad/volosy/): 1 мастер, цены от 4 000 дин
+- [Волосы в Нови-Саде](https://nasta11.github.io/mastera/novi-sad/volosy/): 2 мастера, цены от 1 500 дин
 - [Занятия и мастер-классы в Нови-Саде](https://nasta11.github.io/mastera/novi-sad/zanyatiya-i-master-klassy/): 1 мастер, цены от 1 200 дин
 - [Спорт и фитнес, Сремска Митровица](https://nasta11.github.io/mastera/sremska-mitrovitsa/sport-i-fitnes/): 1 мастер, цены от 700 дин
 - [Домашняя еда и полуфабрикаты в Суботице](https://nasta11.github.io/mastera/subotitsa/domashnyaya-eda-i-polufabrikaty/): 1 мастер, цены от 100 дин
